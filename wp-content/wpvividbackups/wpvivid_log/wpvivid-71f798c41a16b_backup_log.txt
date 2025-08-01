@@ -1,0 +1,75 @@
+Log created: 2025-02-24 18:17:05
+Type: backup
+[2025-02-24 18:17:11][notice]Start backing up.
+[2025-02-24 18:17:11][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.2.26 db version:10.6.20 php ini:safe_mode: memory_limit:512M memory_get_usage:56.25 MB memory_get_peak_usage:56.97 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-02-24 18:17:11][notice]LiteSpeed Server.
+[2025-02-24 18:17:11][notice]Add LiteSpeed Rule
+[2025-02-24 18:17:11][notice]Prepare to backup backup_db files.
+[2025-02-24 18:17:11][notice]Start exporting database.
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_wpfm_backup
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_actionscheduler_claims
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_actionscheduler_groups
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_e_events
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_links
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_term_relationships
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_actionscheduler_logs
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_commentmeta
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_e_submissions_values
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_smush_dir_images
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_term_taxonomy
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_termmeta
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_terms
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_usermeta
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_e_notes_users_relations
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_users
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_comments
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_actionscheduler_actions
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_e_submissions_actions_log
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_e_notes
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_e_submissions
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_options
+[2025-02-24 18:17:11][notice]Preparing to dump table wppl_posts
+[2025-02-24 18:17:12][notice]Preparing to dump table wppl_postmeta
+[2025-02-24 18:17:14][notice]Exporting database finished.
+[2025-02-24 18:17:14][notice]Start compressing database
+[2025-02-24 18:17:14][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_db.sql
+[2025-02-24 18:17:15][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_db.part001.zip, filesize: 7.43 MB
+[2025-02-24 18:17:15][notice]Compressing database completed
+[2025-02-24 18:17:15][notice]Backing up backup_db completed.
+[2025-02-24 18:17:15][notice]Prepare to backup backup_themes files.
+[2025-02-24 18:17:16][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_themes.part001.zip index:458
+[2025-02-24 18:17:16][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_themes.part001.zip success. index:458 file size:12.77 MB
+[2025-02-24 18:17:16][notice]Backing up backup_themes completed.
+[2025-02-24 18:17:16][notice]Prepare to backup backup_plugin files.
+[2025-02-24 18:17:19][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_plugin.part001.zip index:5655
+[2025-02-24 18:17:28][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_plugin.part001.zip success. index:5655 file size:36.42 MB
+[2025-02-24 18:17:28][notice]Backing up backup_plugin completed.
+[2025-02-24 18:17:28][notice]Prepare to backup backup_uploads files.
+[2025-02-24 18:17:28][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_uploads.part001.zip index:339
+[2025-02-24 18:17:30][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_uploads.part001.zip success. index:339 file size:67.21 MB
+[2025-02-24 18:17:31][notice]Backing up backup_uploads completed.
+[2025-02-24 18:17:31][notice]Prepare to backup backup_content files.
+[2025-02-24 18:17:31][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_content.part001.zip index:46
+[2025-02-24 18:17:31][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_content.part001.zip success. index:46 file size:3.94 MB
+[2025-02-24 18:17:31][notice]Backing up backup_content completed.
+[2025-02-24 18:17:31][notice]Prepare to backup backup_core files.
+[2025-02-24 18:17:31][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_core.part001.zip index:2797
+[2025-02-24 18:17:35][notice]Compressing zip file:usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_core.part001.zip success. index:2797 file size:14.35 MB
+[2025-02-24 18:17:35][notice]Backing up backup_core completed.
+[2025-02-24 18:17:35][notice]Prepare to backup backup_merge files.
+[2025-02-24 18:17:35][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_db.zip
+[2025-02-24 18:17:35][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_all.part001.zip, filesize: 4.80 MB
+[2025-02-24 18:17:35][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_themes.zip
+[2025-02-24 18:17:36][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_all.part001.zip, filesize: 17.51 MB
+[2025-02-24 18:17:36][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_plugin.zip
+[2025-02-24 18:17:36][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_all.part001.zip, filesize: 52.80 MB
+[2025-02-24 18:17:37][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_uploads.zip
+[2025-02-24 18:17:38][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_all.part001.zip, filesize: 119.99 MB
+[2025-02-24 18:17:38][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_content.zip
+[2025-02-24 18:17:38][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_all.part001.zip, filesize: 123.92 MB
+[2025-02-24 18:17:38][notice]Prepare to zip file. file: usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_core.zip
+[2025-02-24 18:17:39][notice]Adding zip files completed.usman.schoolcare.pk_wpvivid-71f798c41a16b_2025-02-24-18-17_backup_all.part001.zip, filesize: 137.86 MB
+[2025-02-24 18:17:40][notice]Backing up backup_merge completed.
+[2025-02-24 18:17:40][notice]Backup completed.
+[2025-02-24 18:17:40][notice]LiteSpeed Server.
+[2025-02-24 18:17:40][notice]Clear LiteSpeed Rule

@@ -1,0 +1,57 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backup-*/
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/plugins/hello.php
+wp-content/plugins/akismet/
+wp-content/mu-plugins/
+wp-content/object-cache.php
+wp-content/sunrise.php
+wp-content/backups/
+wp-content/private/
+wp-content/maintenance.php
+wp-content/db.php
+wp-content/*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# Logs
+*.log
+
+# Composer
+/vendor/
+composer.lock
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment files
+.env
+.env.*
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Others
+*.bak
+*.swp
+*.tmp
